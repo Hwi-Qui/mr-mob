@@ -1,1 +1,14 @@
-{"name":"mr-mob","version":"2.0.0","private":true,"scripts":{"start":"node server.js"},"engines":{"node":">=16"}}
+{
+  "name": "mr-mob",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  }
+}

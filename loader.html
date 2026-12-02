@@ -149,7 +149,7 @@ body.ready .fill{animation:flash .6s ease-out}
   var fill=document.getElementById('fill'),pct=document.getElementById('pct'),
       st=document.getElementById('status'),tip=document.getElementById('tip'),
       pb=document.getElementById('pb'),start=document.getElementById('start');
-  var v=0,ti=0,timer,startTime=Date.now(),MIN_DURATION=5000,stalls={25:700,50:900,75:600,90:800},stalledAt={};
+  var v=0,ti=0,timer,startTime=Date.now(),MIN_DURATION=5000;
   function showTip(){
     tip.style.opacity=0;
     setTimeout(function(){tip.textContent=tips[ti++%tips.length];tip.style.opacity=1;},350);

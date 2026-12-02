@@ -1,0 +1,7 @@
+server.js
+data.json
+README_SERVEUR.md
+.env
+.env.*
+node_modules
+.vercel
