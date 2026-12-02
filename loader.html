@@ -156,12 +156,12 @@ body.ready .fill{animation:flash .6s ease-out}
   }
   showTip();var tipTimer=setInterval(showTip,1800);
   function tick(){
-    v=Math.min(100,v+Math.random()*2.0+0.5);
+    v=Math.min(100,v+Math.random()*3.6+0.8);
     var n=Math.floor(v);
     fill.style.width=n+'%';pct.textContent=n+'%';pb.setAttribute('aria-valuenow',n);
     for(var i=steps.length-1;i>=0;i--){if(n>=steps[i][0]){st.textContent=steps[i][1];break;}}
-    if(n>=100){var el=Date.now()-startTime;setTimeout(function(){document.body.classList.add('ready');},Math.max(0,MIN_DURATION-el));return;}
-    timer=setTimeout(tick,150+Math.random()*200);
+    if(n>=100){document.body.classList.add('ready');setTimeout(function(){try{parent.document.getElementById('loader').classList.add('hidden');}catch(e){}parent.postMessage('hide-loader','*');},900);return;}
+    timer=setTimeout(tick,70+Math.random()*70);
   }
   function restart(){
     if(!document.body.classList.contains('ready'))return;
